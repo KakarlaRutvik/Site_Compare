@@ -1,0 +1,16 @@
+streamlit
+selenium
+webdriver-manager
+beautifulsoup4
+trafilatura
+pdfplumber
+ollama
+google-genai
+python-dotenv
+numpy
+pillow
+requests
+mysql-connector-python
+json-repair
+pymupdf
+pytesseractundetected-chromedriver
